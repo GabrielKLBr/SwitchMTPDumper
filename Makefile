@@ -9,11 +9,11 @@ endif
 TOPDIR ?= $(CURDIR)
 include $(DEVKITPRO)/libnx/switch_rules
 
-APP_TITLE   := DumpSwitch
-APP_AUTHOR  := DumpSwitch
+APP_TITLE   := MTP Dumper
+APP_AUTHOR  := GabrielKLBr
 APP_VERSION := 2.0.0
 
-TARGET      := DumpSwitch
+TARGET      := MTPDumper
 BUILD       := build
 SOURCES     := source
 INCLUDES    := include source
